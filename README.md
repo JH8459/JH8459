@@ -62,6 +62,7 @@
 Reporting regressions with minimal reproductions and sending fixes upstream in the **Node.js backend ecosystem**.
 
 - **`mikro-orm`** <img alt="stars" src="https://img.shields.io/github/stars/mikro-orm/mikro-orm?style=flat-square&logo=github&label=stars&color=555555"/>
+  - **[A many-to-one got its own index even when a composite index starts with it](https://github.com/mikro-orm/mikro-orm/issues/8811)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
   - **[A QueryBuilder passed into `sql` or `raw()` params was bound as `'[object Object]'`](https://github.com/mikro-orm/mikro-orm/issues/8570)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
   - **[CLI drops a configured `.ts` config path when no TS loader is installed](https://github.com/mikro-orm/mikro-orm/issues/8531)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
   - **[v7 MariaDB driver no longer pins the session time zone](https://github.com/mikro-orm/mikro-orm/pull/8528)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
