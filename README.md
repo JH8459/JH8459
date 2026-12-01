@@ -39,7 +39,7 @@
   <br/><br/>
   <sub>ALSO WORKED WITH</sub>
   <br/><br/>
-  <img alt="Also worked with" height="62" src="https://skills.syvixor.com/api/icons?i=express,typeorm,prisma,vitest,biome,mysql,postgresql,elasticsearch,docker,argocd,helm,githubactions,aws,signoz,git,react,nextjs,reactnative,expo,tailwind,vite,firebase,supabase,codex,mcp&perline=13"/>
+  <img alt="Also worked with" height="62" src="https://skills.syvixor.com/api/icons?i=express,typeorm,prisma,vitest,biome,mysql,postgresql,elasticsearch,docker,argocd,helm,githubactions,aws,signoz,git,react,nextjs,reactnative,expo,tailwind,vite,firebase,supabase,chatgpt,codex,mcp&perline=13"/>
 </p>
 <br>
 
