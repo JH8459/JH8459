@@ -35,7 +35,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img alt="Main stack" height="48" src="https://skills.syvixor.com/api/icons?i=ts,nodejs,nestjs,mikroorm,mariadb,redis,kafka,kubernetes,opentelemetry,claudecode"/>
+  <img alt="Main stack" height="48" src="https://skills.syvixor.com/api/icons?i=ts,nestjs,nodejs,mikroorm,mariadb,opentelemetry,redis,kafka,claudecode,kubernetes"/>
   <br/><br/>
   <sub>ALSO WORKED WITH</sub>
   <br/><br/>
