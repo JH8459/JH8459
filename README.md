@@ -70,9 +70,6 @@ Reporting regressions with minimal reproductions and sending fixes upstream in t
 - **`signoz-mcp-server`** <img alt="stars" src="https://img.shields.io/github/stars/SigNoz/signoz-mcp-server?style=flat-square&logo=github&label=stars&color=555555"/>
   - **[Top operations could return more than an MCP client accepts](https://github.com/SigNoz/signoz-mcp-server/issues/452)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
   - **[Print the version without an API key or starting the server](https://github.com/SigNoz/signoz-mcp-server/pull/451)** <img alt="state" src="https://img.shields.io/github/pulls/detail/state/SigNoz/signoz-mcp-server/451?style=flat-square&label="/>
-- **`opentelemetry-js-contrib`** <img alt="stars" src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-js-contrib?style=flat-square&logo=github&label=stars&color=555555"/>
-  - **[Mark layer handles wrapped by instrumentation-express](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3882)** <img alt="state" src="https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-js-contrib/3882?style=flat-square&label="/>
-  - **[NestJS handler span kept query values that instrumentation-http redacts](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3866)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
 - **`orca`** <img alt="stars" src="https://img.shields.io/github/stars/stablyai/orca?style=flat-square&logo=github&label=stars&color=555555"/>
   - **[Browser dialogs covered the whole window, even while working in another worktree](https://github.com/stablyai/orca/issues/52930)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
 - **`nestjs/throttler`** <img alt="stars" src="https://img.shields.io/github/stars/nestjs/throttler?style=flat-square&logo=github&label=stars&color=555555"/>
@@ -81,6 +78,8 @@ Reporting regressions with minimal reproductions and sending fixes upstream in t
   - **[Add a MikroORM icon](https://github.com/syvixor/skills-icons/pull/593)** <img alt="state" src="https://img.shields.io/github/pulls/detail/state/syvixor/skills-icons/593?style=flat-square&label="/>
 - **`serena`** <img alt="stars" src="https://img.shields.io/github/stars/oraios/serena?style=flat-square&logo=github&label=stars&color=555555"/>
   - **[Wait for cross-file readiness before sending rename requests](https://github.com/oraios/serena/pull/2254)** <img alt="state" src="https://img.shields.io/github/pulls/detail/state/oraios/serena/2254?style=flat-square&label="/>
+- **`opentelemetry-js-contrib`** <img alt="stars" src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-js-contrib?style=flat-square&logo=github&label=stars&color=555555"/>
+  - **[NestJS handler span kept query values that instrumentation-http redacts](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3866)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
 - **`opentelemetry-js`** <img alt="stars" src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-js?style=flat-square&logo=github&label=stars&color=555555"/>
   - **[CJS apps can need the ESM hook when a dependency is ESM](https://github.com/open-telemetry/opentelemetry-js/pull/7212)** <img alt="state" src="https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-js/7212?style=flat-square&label="/>
 - **`supertest`** <img alt="stars" src="https://img.shields.io/github/stars/forwardemail/supertest?style=flat-square&logo=github&label=stars&color=555555"/>
