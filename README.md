@@ -73,6 +73,10 @@ Reporting regressions with minimal reproductions and sending fixes upstream in t
 - **`opentelemetry-js-contrib`** <img alt="stars" src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-js-contrib?style=flat-square&logo=github&label=stars&color=555555"/>
   - **[Mark layer handles wrapped by instrumentation-express](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3882)** <img alt="state" src="https://img.shields.io/github/pulls/detail/state/open-telemetry/opentelemetry-js-contrib/3882?style=flat-square&label="/>
   - **[NestJS handler span kept query values that instrumentation-http redacts](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3866)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
+- **`orca`** <img alt="stars" src="https://img.shields.io/github/stars/stablyai/orca?style=flat-square&logo=github&label=stars&color=555555"/>
+  - **[Browser dialogs covered the whole window, even while working in another worktree](https://github.com/stablyai/orca/issues/52930)** <img alt="fixed" src="https://img.shields.io/badge/fixed-8957e5?style=flat-square"/>
+- **`nestjs/throttler`** <img alt="stars" src="https://img.shields.io/github/stars/nestjs/throttler?style=flat-square&logo=github&label=stars&color=555555"/>
+  - **[Export the storage record type from the package root](https://github.com/nestjs/throttler/pull/2748)** <img alt="state" src="https://img.shields.io/github/pulls/detail/state/nestjs/throttler/2748?style=flat-square&label="/>
 - **`skills-icons`** <img alt="stars" src="https://img.shields.io/github/stars/syvixor/skills-icons?style=flat-square&logo=github&label=stars&color=555555"/>
   - **[Add a MikroORM icon](https://github.com/syvixor/skills-icons/pull/593)** <img alt="state" src="https://img.shields.io/github/pulls/detail/state/syvixor/skills-icons/593?style=flat-square&label="/>
 - **`serena`** <img alt="stars" src="https://img.shields.io/github/stars/oraios/serena?style=flat-square&logo=github&label=stars&color=555555"/>
